@@ -1,0 +1,47 @@
+# Personal notes, local agent instructions and credentials
+/.local/
+/AGENTS.local.md
+/CLAUDE.local.md
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.lic
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Downloaded data and reproducible generated outputs
+/data/
+/build/
+/artifacts/
+*.bit
+*.xsa
+*.hdf
+
+# FPGA tool caches and raw logs
+.Xil/
+.metadata/
+*.cache/
+*.runs/
+*.gen/
+*.ip_user_files/
+*.jou
+*.log
+*.str
+
+# Editor and operating-system files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+*.swp
+*~
